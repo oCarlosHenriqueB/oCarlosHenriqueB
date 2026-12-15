@@ -40,6 +40,12 @@ projetos e documentação técnica.
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oCarlosHenriqueB/oCarlosHenriqueB/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oCarlosHenriqueB/oCarlosHenriqueB/output/github-snake.svg" />
+  <img alt="Cobrinha comendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/oCarlosHenriqueB/oCarlosHenriqueB/output/github-snake.svg" />
+</picture>
+
 ## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-henrique-bresio-8a7057191/)
