@@ -14,7 +14,7 @@ projetos e documentação técnica.
 |---|---|---|
 | [**Timesheet**](https://github.com/oCarlosHenriqueB/timesheet-showcase) | Apontamento de horas por projeto com aprovação do gestor, alertas de orçamento e prazo, workload da equipe, relatórios e avisos por e-mail. 32 versões em um mês, 150+ testes automatizados, deploy contínuo | Flutter Web · FastAPI · PostgreSQL · GitHub Actions · Render |
 | [**Second Brain Agent**](https://github.com/oCarlosHenriqueB/second-brain-agent) | Agente de conhecimento pessoal: texto → resumo + flashcards em Markdown, com arquitetura em camadas e testes | Python · Ollama · Claude API |
-| [**Orbis**](https://github.com/oCarlosHenriqueB/orbis-os) | App mobile de ordens de serviço para engenharia clínica hospitalar: equipamentos, manutenções e histórico técnico | Flutter · BLoC · go_router · Dio |
+| [**Orbis**](https://github.com/oCarlosHenriqueB/orbis-os) | App mobile de ordens de serviço para engenharia clínica hospitalar: equipamentos, manutenções e histórico técnico | Flutter · Firebase · BLoC · go_router |
 
 > O código do Timesheet é privado; o link leva a uma vitrine com telas (dados fictícios) e a arquitetura.
 
